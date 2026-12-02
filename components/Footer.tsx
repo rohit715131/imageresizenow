@@ -6,9 +6,10 @@ export function Footer() {
   return (
     <footer className="w-full border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 text-slate-600 dark:text-slate-400 text-xs sm:text-sm mt-16 transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8">
+        {/* Brand spans 2 columns + 5 link columns = 7, so everything fits on one row at lg */}
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-7 gap-x-6 gap-y-8">
           {/* Brand Info */}
-          <div className="col-span-2">
+          <div className="col-span-2 md:col-span-3 lg:col-span-2 lg:pr-4">
             <Link href="/" className="flex items-center gap-2 group mb-3">
               <div className="w-8 h-8 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-600 text-white flex items-center justify-center font-bold text-sm shadow-md shadow-blue-500/20">
                 IR
@@ -144,7 +145,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/resize/passport-photo" className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
-                  Passport Photo (2×2" / 600×600 px)
+                  Passport Photo 600×600
                 </Link>
               </li>
               <li>
