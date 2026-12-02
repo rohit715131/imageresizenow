@@ -1,4 +1,5 @@
 import { ProgrammaticPageData } from './types';
+import { EXTRA_CONTENT } from './programmatic-extra';
 
 // ==========================================
 // RESIZE PROGRAMMATIC PAGES
@@ -1108,3 +1109,26 @@ export const PRESET_PAGES: Record<string, ProgrammaticPageData> = {
     ]
   }
 };
+
+// ==========================================
+// MERGE EXTRA PAGE-SPECIFIC CONTENT (see lib/programmatic-extra.ts)
+// ==========================================
+function mergeExtra(prefix: string, pages: Record<string, ProgrammaticPageData>) {
+  for (const [slug, page] of Object.entries(pages)) {
+    const extra = EXTRA_CONTENT[`${prefix}/${slug}`];
+    if (!extra) continue;
+    if (extra.faqs) page.faqs = [...page.faqs, ...extra.faqs];
+    if (extra.contentSections) page.contentSections = [...page.contentSections, ...extra.contentSections];
+    if (extra.relatedPages) {
+      const seen = new Set((page.relatedPages || []).map((r) => r.href));
+      page.relatedPages = [
+        ...(page.relatedPages || []),
+        ...extra.relatedPages.filter((r) => r.href !== `/${prefix}/${slug}` && !seen.has(r.href)),
+      ];
+    }
+  }
+}
+
+mergeExtra('resize', RESIZE_PAGES);
+mergeExtra('compress', COMPRESS_PAGES);
+mergeExtra('convert', CONVERT_PAGES);
