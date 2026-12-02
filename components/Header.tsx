@@ -98,6 +98,7 @@ export function Header() {
       { name: 'Compress PDF to 200 KB', href: '/compress-pdf-to-200kb' },
       { name: 'Compress PDF to 500 KB', href: '/compress-pdf-to-500kb' },
       { name: 'Reduce PDF Size', href: '/reduce-pdf-size' },
+      { name: 'Resize PDF (PDF Resizer)', href: '/resize-pdf' },
     ],
   };
 

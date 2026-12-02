@@ -108,6 +108,11 @@ export function Footer() {
                   Reduce PDF Size
                 </Link>
               </li>
+              <li>
+                <Link href="/resize-pdf" className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+                  Resize PDF Online
+                </Link>
+              </li>
             </ul>
           </div>
 

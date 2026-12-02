@@ -419,6 +419,7 @@ Important considerations:
       },
     ],
     relatedPages: [
+      { title: 'Resize PDF Online (PDF Resizer)', href: '/resize-pdf' },
       { title: 'Compress PDF to 100 KB', href: '/compress-pdf-to-100kb' },
       { title: 'Compress PDF to 200 KB', href: '/compress-pdf-to-200kb' },
       { title: 'Compress PDF to 500 KB', href: '/compress-pdf-to-500kb' },
@@ -737,7 +738,101 @@ Because the tool executes 100% client-side, it functions even on restricted corp
       { title: 'Compress PDF to 100KB', href: '/compress-pdf-to-100kb' },
       { title: 'Image to PDF Converter', href: '/image-to-pdf' },
       { title: 'JPG to PDF Converter', href: '/jpg-to-pdf' },
+      { title: 'Resize PDF Online', href: '/resize-pdf' },
       { title: 'Compress Image Online', href: '/compress' },
+    ],
+  },
+
+  // ==========================================
+  // "RESIZE PDF" INTENT PAGE (targets GSC queries: pdf resizer, resize pdf online free)
+  // ==========================================
+  'resize-pdf': {
+    slug: 'resize-pdf',
+    route: '/resize-pdf',
+    title: 'PDF Resizer - Resize PDF Online Free (100KB, 200KB, 500KB)',
+    metaDescription:
+      'Free online PDF resizer. Resize PDF file size to 100KB, 200KB, 500KB or any limit in seconds. No signup, no watermark, and files never leave your device.',
+    h1: 'PDF Resizer - Resize PDF File Size Online Free',
+    toolType: 'compress-pdf',
+    badge: 'Free PDF Resizer',
+    description:
+      'Resize PDF files to a smaller size for email, job portals, exam forms and government websites. Pick a target like 100 KB or 200 KB and download the resized PDF instantly. Everything runs in your browser, so your documents are never uploaded.',
+    defaultConfig: {
+      compressPreset: 'target',
+      targetKb: 200,
+    },
+    howToSteps: [
+      {
+        name: 'Upload Your PDF',
+        text: 'Drag and drop or select the PDF you want to resize from your phone or computer.',
+      },
+      {
+        name: 'Choose a Target Size',
+        text: 'Enter a target such as 100 KB, 200 KB or 500 KB, or pick a Low, Medium or High compression level.',
+      },
+      {
+        name: 'Resize the PDF',
+        text: 'Click the button and watch each page get resized and optimized in real time.',
+      },
+      {
+        name: 'Download',
+        text: 'Compare the old and new file size, then download your resized PDF. No watermark.',
+      },
+    ],
+    contentSections: [
+      {
+        title: 'Resize PDF File Size for Online Forms and Email',
+        content: `Most job portals, university applications, visa forms and government exam websites set a strict upload limit such as 100 KB, 200 KB, 500 KB or 1 MB. Scanned PDFs from a phone or office scanner are usually several megabytes, so they get rejected.
+
+This PDF resizer re-encodes every page at a web-friendly resolution and quality so the file fits the limit while the text stays readable. Choose a target size and the tool works out the settings for you.`,
+      },
+      {
+        title: 'A Private PDF Resizer That Works Without Uploading',
+        content: `Many free PDF resizers upload your documents to their servers. ImageResizeNow resizes the PDF inside your own browser, so ID cards, certificates, bank statements and signed forms never leave your device.
+
+It works on Windows, Mac, Linux, Android and iPhone with no app to install, no account and no watermark on the output.`,
+      },
+      {
+        title: 'Resize PDF vs. Compress PDF: What Is the Difference?',
+        content: `When people search for "resize PDF" they usually want a smaller file size in KB or MB, which is the same thing as compressing a PDF. This page is set up for exactly that: shrinking the file so it uploads successfully.
+
+If you need a specific limit, you can also use the dedicated pages to compress a PDF to 100 KB, 200 KB or 500 KB.`,
+      },
+    ],
+    faqs: [
+      {
+        question: 'How do I resize a PDF file online for free?',
+        answer:
+          'Upload the PDF on this page, set a target size such as 100 KB or 200 KB, and click the button. The resized PDF is ready to download in a few seconds. It is completely free with no signup and no watermark.',
+      },
+      {
+        question: 'Can I resize a PDF to 100 KB or 200 KB?',
+        answer:
+          'Yes. Enter 100 or 200 as the target and the tool lowers the image resolution and quality of each page to get the file under that limit. Very long documents may need a larger target to stay readable.',
+      },
+      {
+        question: 'Is this PDF resizer safe for private documents?',
+        answer:
+          'Yes. Your PDF is processed entirely in your browser. It is never uploaded to a server, so nobody else can see or store your file.',
+      },
+      {
+        question: 'Can I resize a PDF on my phone?',
+        answer:
+          'Yes. The PDF resizer works in Chrome, Safari and other mobile browsers on Android and iPhone. Pick the file from your Files or Downloads folder and resize it right on your phone.',
+      },
+      {
+        question: 'Will the text in my PDF still be readable after resizing?',
+        answer:
+          'Yes at normal targets. Pages are converted to optimized images, so text stays clear to read but may no longer be selectable or searchable. Use a higher target size if you need sharper output.',
+      },
+    ],
+    relatedPages: [
+      { title: 'Compress PDF to 100KB', href: '/compress-pdf-to-100kb' },
+      { title: 'Compress PDF to 200KB', href: '/compress-pdf-to-200kb' },
+      { title: 'Compress PDF to 500KB', href: '/compress-pdf-to-500kb' },
+      { title: 'Reduce PDF Size', href: '/reduce-pdf-size' },
+      { title: 'Image to PDF Converter', href: '/image-to-pdf' },
+      { title: 'Resize Image Online', href: '/resize' },
     ],
   },
 };

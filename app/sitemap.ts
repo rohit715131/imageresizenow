@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Stable dates reflecting real content updates rather than build timestamps
   const dateRecent = new Date('2026-10-21T00:00:00Z');
+  const dateSeoUpdate = new Date('2026-12-02T00:00:00Z');
   const dateCore = new Date('2026-10-20T00:00:00Z');
   const datePdfLaunch = new Date('2026-10-19T00:00:00Z');
   const dateInitialProgrammatic = new Date('2026-10-18T00:00:00Z');
@@ -40,7 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/crop`,
-      lastModified: dateCore,
+      lastModified: dateSeoUpdate,
       changeFrequency: 'weekly',
       priority: 0.9,
     },
@@ -79,7 +80,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Programmatic Resize pages (all unified under /resize/)
   const resizeRoutes: MetadataRoute.Sitemap = Object.keys(RESIZE_PAGES).map((slug) => ({
     url: `${baseUrl}/resize/${slug}`,
-    lastModified: slug === 'exam-signature' ? dateRecent : dateInitialProgrammatic,
+    lastModified: slug === '500x500' ? dateSeoUpdate : slug === 'exam-signature' ? dateRecent : dateInitialProgrammatic,
     changeFrequency: 'weekly',
     priority: 0.85,
   }));
@@ -111,9 +112,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // PDF Tools and Variant pages
   const pdfRoutes: MetadataRoute.Sitemap = Object.values(PDF_PAGES).map((page) => ({
     url: `${baseUrl}${page.route}`,
-    lastModified: datePdfLaunch,
+    lastModified: page.slug === 'resize-pdf' ? dateSeoUpdate : datePdfLaunch,
     changeFrequency: 'weekly',
-    priority: page.slug === 'image-to-pdf' || page.slug === 'compress-pdf' ? 0.95 : 0.85,
+    priority: page.slug === 'image-to-pdf' || page.slug === 'compress-pdf' || page.slug === 'resize-pdf' ? 0.95 : 0.85,
   }));
 
   return [

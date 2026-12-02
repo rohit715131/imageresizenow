@@ -572,6 +572,9 @@ export default function HomePage() {
             <Link href="/reduce-pdf-size" className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
               Reduce PDF Size
             </Link>
+            <Link href="/resize-pdf" className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+              Resize PDF Online
+            </Link>
           </div>
         </div>
       </section>

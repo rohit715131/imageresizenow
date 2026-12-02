@@ -178,8 +178,8 @@ export const RESIZE_PAGES: Record<string, ProgrammaticPageData> = {
   },
   '500x500': {
     slug: '500x500',
-    title: 'Resize Image to 500x500 Pixels Online Free - 500x500 Image Converter',
-    metaDescription: 'Resize images to 500x500 pixels online free. Fast 500x500 image converter for Amazon, Shopify, WhatsApp avatars, and product thumbnails with zero uploads.',
+    title: '500x500 Image Converter - Resize Image to 500x500 Pixels Free',
+    metaDescription: 'Convert any image to 500x500 pixels free. Make a 500x500 profile picture (pfp), logo, or product photo in seconds. No signup, no watermark, no uploads.',
     h1: 'Resize Image to 500x500 Pixels (500x500 Image Converter)',
     toolType: 'resize',
     badge: 'Product & Avatar Size',
@@ -198,6 +198,18 @@ export const RESIZE_PAGES: Record<string, ProgrammaticPageData> = {
       {
         question: 'Why 500x500 pixels for e-commerce?',
         answer: 'Most marketplace shopping carts and category listing pages display product thumbnails at 500x500 px. Having uniform 500x500 assets ensures visual consistency.'
+      },
+      {
+        question: 'How do I make a 500x500 profile picture (pfp) or logo?',
+        answer: 'Upload your photo or logo, keep the 500x500 preset selected, and download. If your image is not square, crop it to a 1:1 ratio first with the free crop tool so nothing gets stretched.'
+      },
+      {
+        question: 'Will converting to 500x500 stretch my image?',
+        answer: 'Only if the original is not square and the aspect ratio lock is off. For non-square photos, crop to 1:1 first, then resize to 500x500 for a clean result.'
+      },
+      {
+        question: 'Is this 500x500 image converter free?',
+        answer: 'Yes. It is completely free with no signup and no watermark, and your image is processed in your browser instead of being uploaded.'
       }
     ],
     contentSections: [

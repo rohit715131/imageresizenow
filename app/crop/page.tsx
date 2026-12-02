@@ -3,14 +3,17 @@ import { ToolPageTemplate } from '@/components/ToolPageTemplate';
 import { ProgrammaticPageData } from '@/lib/types';
 
 export const metadata: Metadata = {
-  title: 'Crop Image Online Free - Aspect Ratio & Visual Selector',
+  title: 'Crop Image Online Free - Photo Cropper by Pixels & Ratio',
   description:
-    'Free online image cropper. Crop images to free or fixed aspect ratios (1:1, 16:9, 4:3, 9:16). Rotate 90 degrees and flip horizontal/vertical. 100% private in browser.',
+    'Crop photos online free. Crop an image to a specific size in pixels or to 1:1, 16:9, 4:3 or 9:16 aspect ratio, rotate and flip. No signup, no uploads, no watermark.',
   keywords: [
-    'image cropper',
     'crop image online',
-    'image editor',
-    'image processing',
+    'image cropper',
+    'crop photo online',
+    'online image cropper',
+    'crop image to specific size',
+    'crop image by pixels',
+    'crop image with aspect ratio',
     'square photo cropper',
     'rotate image online',
   ],
@@ -36,6 +39,11 @@ const pageData: ProgrammaticPageData = {
     { name: 'Crop & Download', text: 'Click "Crop & Save" and download your perfectly cropped picture.' },
   ],
   faqs: [
+    {
+      question: 'Can I crop an image to a specific size in pixels?',
+      answer:
+        'Yes. Type the exact width and height in pixels into the crop size fields, or drag the 8 handles on the crop box. The selection stays inside the image so you always get exactly the area you chose.',
+    },
     {
       question: 'Can I crop to a square 1:1 ratio for Instagram or avatars?',
       answer:
